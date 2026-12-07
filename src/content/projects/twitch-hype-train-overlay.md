@@ -2,9 +2,6 @@
 title: "Twitch Hype Train Overlay"
 description: "A live OBS overlay that turns Twitch Hype Train events into a custom animated train, with creator-managed artwork, motion settings and private overlay links."
 tags: ["TypeScript", "Twitch EventSub", "Cloudflare Workers", "Durable Objects", "WebSockets", "OBS"]
-links:
-  - label: "Visit live tool"
-    url: "https://train.livestream.tools/"
 order: 2
 homepageOrder: 3
 status: "Live"
