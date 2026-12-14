@@ -1,13 +1,13 @@
 ---
 title: "Twitch Hype Train Overlay"
-description: "A live OBS overlay that turns Twitch Hype Train events into a custom animated train, with creator-managed artwork, motion settings and private overlay links."
+description: "A Twitch Hype Train overlay for OBS that turns Hype Train events into a custom animated train, with creator-managed artwork, motion settings and private overlay links. Public beta; access by request."
 tags: ["TypeScript", "Twitch EventSub", "Cloudflare Workers", "Durable Objects", "WebSockets", "OBS"]
 links:
-  - label: "Visit live tool"
+  - label: "Try the beta demo"
     url: "https://train.livestream.tools/"
 order: 2
 homepageOrder: 3
-status: "Live"
+status: "Beta - access by request"
 projectType: "Real-time stream overlay"
 relatedProjects: ["crumpet-community-site", "automated-twitch-archiving"]
 highlights:
@@ -56,6 +56,21 @@ Private overlay links can be created, copied, rotated and revoked before being a
 - **D1:** Configuration, sessions and event history.
 - **R2:** Uploaded train artwork.
 - **KV:** Short-lived lookups and event deduplication.
+
+## Adding it to OBS
+
+1. **Request access.** Sign in with the Twitch account that owns your channel and submit an access request. Approval is needed before the live overlay will connect to your channel.
+2. **Upload your train artwork.** In Train artwork, add an engine and carriages, using the wheel baseline and colour-coded couplers to line them up. Then set the height and animation speed under Overlay settings.
+3. **Copy the Browser Source URL.** Under OBS sources, generate a link if you do not already have one, then copy it. In OBS, choose Sources → + → Browser, paste the URL, and set the width and height to match your scene canvas so the train crosses the full width.
+4. **Place and test the source.** Make sure the Browser Source sits above your game or camera capture in the Sources list, then use Start test, Level up and End test in Creator Studio to check the animation. An empty source between Hype Trains is normal.
+
+## Common questions
+
+**Can I try it without access?** Yes. The demo on the beta page runs in the browser with no Twitch account and no OBS. The live overlay itself needs approved access before it will connect to your channel.
+
+**Why is my overlay blank?** The overlay only appears during a live or test Hype Train. If a live train does not show, check that OBS is on the right scene with the correct channel link, that your artwork is set up in Creator Studio, and that your Twitch account has been approved for Hype Train access.
+
+**Where is the full guide?** The beta page at [train.livestream.tools](https://train.livestream.tools/) covers OBS setup, testing and troubleshooting in full.
 
 ## Current State
 
